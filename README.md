@@ -98,7 +98,7 @@ SharePoint coverage is included in the Microsoft 365 Tenant Deployment project a
 
 ## 3. Identity & Access Management (Entra ID)
 
-**Focus:** Identity lifecycle (Joiner • Mover • Leaver), identity administration, authentication, Conditional Access, privileged access, and Zero Trust..
+**Focus:** Identity lifecycle (Joiner • Mover • Leaver), identity administration, authentication, Conditional Access, privileged access, enterprise application integration, SSO, SCIM provisioning, access reviews, and Zero Trust.
 
 | Project | Skills & Focus |
 | --- | --- |
@@ -107,7 +107,7 @@ SharePoint coverage is included in the Microsoft 365 Tenant Deployment project a
 | [Privileged Identity Management](https://github.com/kingsrule50/privileged-identity-management-pim-lab) | PIM • Just-in-Time Access • MFA • RBAC |
 | [Enterprise IAM Lifecycle (JML)](https://github.com/kingsrule50/enterprise-iam-lifecycle-jml-automation) | Joiner • Mover • Leaver • AD + Entra ID • Graph • ServiceNow |
 | [Enterprise IAM — SSO & SCIM Provisioning](https://github.com/kingsrule50/enterprise-entra-sso-scim-provisioning) | SAML SSO • SCIM 2.0 • Enterprise Applications • Group-Based Access • PowerShell • Graph |
-| [Enterprise IAM — Periodic Access Reviews](https://github.com/kingsrule50/enterprise-entra-access-reviews-governance) | Entra ID Governance • Access Certification • Guest Access • Access Remediation • Graph • ServiceNow |
+| [Enterprise IAM — Periodic Access Reviews](https://github.com/kingsrule50/enterprise-entra-access-reviews-governance) | Entra ID Governance • Access Certification • Guest Access • Enterprise App Reviews • Access Remediation • Graph PowerShell • ServiceNow |
 
 ---
 ## 4. Microsoft Purview
