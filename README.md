@@ -106,6 +106,8 @@ SharePoint coverage is included in the Microsoft 365 Tenant Deployment project a
 | [Conditional Access & MFA](https://github.com/kingsrule50/conditional-access-mfa-lab) | Entra ID • MFA • Access Policies |
 | [Privileged Identity Management](https://github.com/kingsrule50/privileged-identity-management-pim-lab) | PIM • Just-in-Time Access • MFA • RBAC |
 | [Enterprise IAM Lifecycle (JML)](https://github.com/kingsrule50/enterprise-iam-lifecycle-jml-automation) | Joiner • Mover • Leaver • AD + Entra ID • Graph • ServiceNow |
+| [Enterprise IAM — SSO & SCIM Provisioning](https://github.com/kingsrule50/enterprise-entra-sso-scim-provisioning) | SAML SSO • SCIM 2.0 • Enterprise Applications • Group-Based Access • PowerShell • Graph |
+| [Enterprise IAM — Periodic Access Reviews](https://github.com/kingsrule50/enterprise-entra-access-reviews-governance) | Entra ID Governance • Access Certification • Guest Access • Access Remediation • Graph • ServiceNow |
 
 ---
 ## 4. Microsoft Purview
