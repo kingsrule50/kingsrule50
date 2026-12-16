@@ -47,24 +47,24 @@ Projects are organized by technical discipline, with implementation documentatio
 
 ## 1. Microsoft 365 Administration
 
-**Focus:** Tenant administration, messaging, collaboration, endpoint management, and secure access to Microsoft 365 services.
+Tenant administration, messaging, collaboration, endpoint management, and secure access to Microsoft 365 services.
 
 ### Tenant Administration
 
-| Project | Skills & Focus |
+| Project | Skills |
 | --- | --- |
 | [Microsoft 365 Tenant Deployment](https://github.com/kingsrule50/microsoft-365-tenant-deployment) | Microsoft 365 • Exchange • SharePoint • Teams |
 
 ### Exchange Online & Email Security
 
-| Project | Skills & Focus |
+| Project | Skills |
 | --- | --- |
 | [Exchange Online Enterprise](https://github.com/kingsrule50/m365-exchange-online-enterprise-lab) | Mailbox Administration • Delegation • Mail Flow • Message Trace |
 | [Exchange Online & Email Security](https://github.com/kingsrule50/m365-exchange-email-security-lab) | Defender for Office 365 • Safe Links • Phishing Simulation |
 
 ### Microsoft Teams & Collaboration
 
-| Project | Skills & Focus |
+| Project | Skills |
 | --- | --- |
 | [Microsoft Teams Rollout](https://github.com/kingsrule50/soulinspire-m365-teams-rollout) | Teams • Governance • Administration |
 
@@ -74,7 +74,7 @@ SharePoint coverage is included in the Microsoft 365 Tenant Deployment project a
 
 ### Intune & Windows Autopilot
 
-| Project | Skills & Focus |
+| Project | Skills |
 | --- | --- |
 | [Windows Autopilot & Intune](https://github.com/kingsrule50/windows-autopilot-intune) | Intune • Autopilot • Entra ID • Device Compliance |
 
@@ -82,9 +82,9 @@ SharePoint coverage is included in the Microsoft 365 Tenant Deployment project a
 
 ## 2. Azure Administration
 
-**Focus:** Azure networking, compute, storage, managed identities, governance, and operational maintenance.
+Azure networking, compute, storage, managed identities, governance, and operational maintenance.
 
-| Project | Skills & Focus |
+| Project | Skills |
 | --- | --- |
 | [Azure Secure 2-Tier Web App](https://github.com/kingsrule50/azure-secure-2tier-web-app-lab) | VNets • NSGs • Linux • Network Segmentation |
 | [Azure APIM Secure Backend](https://github.com/kingsrule50/azure-apim-secure-backend-lab) | API Management • Terraform • API Security |
@@ -98,9 +98,9 @@ SharePoint coverage is included in the Microsoft 365 Tenant Deployment project a
 
 ## 3. Identity & Access Management (Entra ID, AD & Okta)
 
-**Focus:** Identity lifecycle (Joiner • Mover • Leaver), identity administration, authentication, Conditional Access, privileged access, enterprise application integration, SSO, SCIM provisioning, access reviews, and Zero Trust.
+Identity lifecycle (Joiner • Mover • Leaver), identity administration, authentication, Conditional Access, privileged access, enterprise application integration, SSO, SCIM provisioning, access reviews, and Zero Trust.
 
-| Project | Skills & Focus |
+| Project | Skills |
 | --- | --- |
 | [Microsoft Entra Identity Security](https://github.com/kingsrule50/m365-entra-identity-security-lab) | Conditional Access • FIDO2 Passkeys • PIM • Zero Trust |
 | [Conditional Access & MFA](https://github.com/kingsrule50/conditional-access-mfa-lab) | Entra ID • MFA • Access Policies |
@@ -112,9 +112,9 @@ SharePoint coverage is included in the Microsoft 365 Tenant Deployment project a
 ---
 ## 4. Microsoft Purview
 
-**Focus:** Information protection, data loss prevention, sensitivity labels, retention, and compliance.
+Information protection, data loss prevention, sensitivity labels, retention, and compliance.
 
-| Project | Skills & Focus |
+| Project | Skills |
 | --- | --- |
 | [Microsoft Purview Data Protection](https://github.com/kingsrule50/m365-purview-data-protection) | Purview • DLP • Sensitivity Labels • Retention |
 | [Purview DLP Investigation & Tuning](https://github.com/kingsrule50/m365-purview-dlp-investigation-tuning-lab) | DLP Investigation • Policy Tuning |
@@ -123,9 +123,9 @@ SharePoint coverage is included in the Microsoft 365 Tenant Deployment project a
 
 ## 5. Sentinel / SOC Operations
 
-**Focus:** Security monitoring, KQL, detection engineering, incident investigation, insider risk correlation, and vulnerability management.
+Security monitoring, KQL, detection engineering, incident investigation, insider risk correlation, and vulnerability management.
 
-| Project | Skills & Focus |
+| Project | Skills |
 | --- | --- |
 | [Microsoft Sentinel SOC](https://github.com/kingsrule50/microsoft-sentinel-soc) | Microsoft Sentinel • KQL • Security Monitoring |
 | [Sentinel Detection Engineering](https://github.com/kingsrule50/microsoft-sentinel-detection-engineering-lab) | KQL • Detection Rules • Incident Investigation |
@@ -137,17 +137,17 @@ SharePoint coverage is included in the Microsoft 365 Tenant Deployment project a
 
 ## 6. Copilot / AI in the Microsoft Ecosystem
 
-**Focus:** Microsoft 365 Copilot, Copilot Studio, Security Copilot, AI security and governance, and GitHub Copilot for Azure administration.
+Microsoft 365 Copilot, Copilot Studio, Security Copilot, AI security and governance, and GitHub Copilot for Azure administration.
 
 ---
 
 ## 7. Infrastructure and Automation
 
-**Focus:** Infrastructure as code, Windows Server, Active Directory, file services, PowerShell, and workflow automation.
+Infrastructure as code, Windows Server, Active Directory, file services, PowerShell, and workflow automation.
 
 ### Enterprise Infrastructure Series
 
-| Project | Skills & Focus |
+| Project | Skills |
 | --- | --- |
 | [Lab 1 — Terraform Infrastructure](https://github.com/kingsrule50/ntfs-lab-terraform) | Infrastructure Provisioning • Terraform |
 | [Lab 2 — Active Directory](https://github.com/kingsrule50/ntfs-lab-ad) | Windows Server • Active Directory |
@@ -157,7 +157,7 @@ SharePoint coverage is included in the Microsoft 365 Tenant Deployment project a
 
 ### Security Administration & Automation
 
-| Project | Skills & Focus |
+| Project | Skills |
 | --- | --- |
 | [M365 SecOps Automation Toolkit](https://github.com/kingsrule50/m365-secops-automation-toolkit) | PowerShell • Microsoft Graph • Identity Auditing • Compliance Checks |
 
@@ -167,7 +167,7 @@ SharePoint coverage is included in the Microsoft 365 Tenant Deployment project a
 
 ## 8. Power Platform & Power Automate
 
-**Focus:** Microsoft Forms, SharePoint, Power Automate approvals, Power Apps and workflow integration.
+Microsoft Forms, SharePoint, Power Automate approvals, Power Apps and workflow integration.
 
 ---
 
