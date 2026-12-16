@@ -42,8 +42,6 @@ Projects are organized by technical discipline, with implementation documentatio
 6. [Copilot / AI in the Microsoft Ecosystem](#6-copilot--ai-in-the-microsoft-ecosystem)
 7. [Infrastructure and Automation](#7-infrastructure-and-automation)
 8. [Power Platform & Power Automate](#8-power-platform--power-automate)
-9. [Enterprise Troubleshooting & Technical Support](#9-enterprise-troubleshooting--technical-support)
-10. [Technical Knowledge & Interview Preparation](#10-technical-knowledge--interview-preparation)
 
 ---
 
@@ -170,25 +168,6 @@ SharePoint coverage is included in the Microsoft 365 Tenant Deployment project a
 ## 8. Power Platform & Power Automate
 
 **Focus:** Microsoft Forms, SharePoint, Power Automate approvals, Power Apps and workflow integration.
-
----
-
-## 9. Enterprise Troubleshooting & Technical Support
-
-**Focus:** Ticket-based diagnosis, root cause analysis, remediation and validation across Microsoft 365, Azure, Entra ID, endpoints and infrastructure.
-
-### Existing service desk projects
-
-| Project | Skills & Focus |
-| --- | --- |
-| [Kingsrule Helpdesk](https://github.com/kingsrule50/kingsrule-helpdesk-lab) | IT Support • Helpdesk Operations • Service Management |
-| [ServiceNow ITSM](https://github.com/kingsrule50/servicenow-itsm-lab) | IT Service Management • ServiceNow |
-
----
-
-## 10. Technical Knowledge & Interview Preparation
-
-**Focus:** Scenario-based technical explanations, architecture decisions, troubleshooting and role-specific interview preparation.
 
 ---
 
