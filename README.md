@@ -45,8 +45,6 @@ Projects are organized by technical discipline, with implementation documentatio
 9. [Enterprise Troubleshooting & Technical Support](#9-enterprise-troubleshooting--technical-support)
 10. [Technical Knowledge & Interview Preparation](#10-technical-knowledge--interview-preparation)
 
-[Lab Roadmap & Completion Tracker](LAB-ROADMAP.md) · [Reusable Lab Template](LAB-TEMPLATE.md)
-
 ---
 
 ## 1. Microsoft 365 Administration
@@ -121,7 +119,7 @@ SharePoint coverage is included in the Microsoft 365 Tenant Deployment project a
 | Project | Skills & Focus |
 | --- | --- |
 | [Microsoft Purview Data Protection](https://github.com/kingsrule50/m365-purview-data-protection) | Purview • DLP • Sensitivity Labels • Retention |
-| Purview DLP Investigation & Tuning | Repository availability pending verification |
+| [Purview DLP Investigation & Tuning](https://github.com/kingsrule50/m365-purview-dlp-investigation-tuning-lab) | DLP Investigation • Policy Tuning |
 | [Microsoft Purview Endpoint DLP — SFTP Protection](https://github.com/kingsrule50/m365-purview-endpoint-dlp-sftp) | Endpoint DLP • SFTP Security • Audit & Block • User Override |
 ---
 
@@ -143,8 +141,6 @@ SharePoint coverage is included in the Microsoft 365 Tenant Deployment project a
 
 **Focus:** Microsoft 365 Copilot, Copilot Studio, Security Copilot, AI security and governance, and GitHub Copilot for Azure administration.
 
-**Planned labs:** Copilot administration, permissions and data protection, and a Copilot Studio IT helpdesk agent. No completed public lab is claimed here.
-
 ---
 
 ## 7. Infrastructure and Automation
@@ -161,12 +157,6 @@ SharePoint coverage is included in the Microsoft 365 Tenant Deployment project a
 
 **Series order:** Terraform Infrastructure → Active Directory → Enterprise File Server
 
-### Planned Project: Active Directory & Kerberos Authentication
-
-**Scope:** Domain authentication, Kerberos tickets, service principal names (SPNs), and authentication troubleshooting.
-
-**Status:** Planned — repository not yet created.
-
 ### Security Administration & Automation
 
 | Project | Skills & Focus |
@@ -181,15 +171,11 @@ SharePoint coverage is included in the Microsoft 365 Tenant Deployment project a
 
 **Focus:** Microsoft Forms, SharePoint, Power Automate approvals, Power Apps and workflow integration.
 
-**Planned labs:** IT access request and approval automation; Forms-to-SharePoint integration; onboarding workflow. Personal demonstrations will use synthetic data and remain separate from organizational work.
-
 ---
 
 ## 9. Enterprise Troubleshooting & Technical Support
 
 **Focus:** Ticket-based diagnosis, root cause analysis, remediation and validation across Microsoft 365, Azure, Entra ID, endpoints and infrastructure.
-
-**Planned labs:** Exchange mail flow, Teams connectivity, Entra sign-in and MFA, Intune enrollment, Azure VM connectivity and Jira Service Management.
 
 ### Existing service desk projects
 
@@ -203,8 +189,6 @@ SharePoint coverage is included in the Microsoft 365 Tenant Deployment project a
 ## 10. Technical Knowledge & Interview Preparation
 
 **Focus:** Scenario-based technical explanations, architecture decisions, troubleshooting and role-specific interview preparation.
-
-Public projects serve as evidence for interview discussions. Personal interview notes remain private; no public interview repository is claimed.
 
 ---
 
