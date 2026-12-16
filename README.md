@@ -36,13 +36,16 @@ Projects are organized by technical discipline, with implementation documentatio
 
 1. [Microsoft 365 Administration](#1-microsoft-365-administration)
 2. [Azure Administration](#2-azure-administration)
-3. [Identity & Access Management](#3-microsoft-entra-id)
+3. [Identity & Access Management (Entra ID, AD & Okta)](#3-identity--access-management-entra-id-ad--okta)
 4. [Microsoft Purview](#4-microsoft-purview)
 5. [Sentinel / SOC Operations](#5-sentinel--soc-operations)
 6. [Copilot / AI in the Microsoft Ecosystem](#6-copilot--ai-in-the-microsoft-ecosystem)
 7. [Infrastructure and Automation](#7-infrastructure-and-automation)
+8. [Power Platform & Power Automate](#8-power-platform--power-automate)
+9. [Enterprise Troubleshooting & Technical Support](#9-enterprise-troubleshooting--technical-support)
+10. [Technical Knowledge & Interview Preparation](#10-technical-knowledge--interview-preparation)
 
-[General Lab Collection](#general-lab-collection)
+[Lab Roadmap & Completion Tracker](LAB-ROADMAP.md) · [Reusable Lab Template](LAB-TEMPLATE.md)
 
 ---
 
@@ -93,10 +96,11 @@ SharePoint coverage is included in the Microsoft 365 Tenant Deployment project a
 | [Azure Static Website](https://github.com/kingsrule50/azure-static-website-lab) | Storage • Terraform • CI/CD |
 | [Azure Governance & Policy](https://github.com/kingsrule50/azure-governance-policy-lab) | Azure Policy • RBAC • Compliance |
 | [Azure Update Manager](https://github.com/kingsrule50/azure-update-manager-lab) | Patch Management • Terraform |
+| [Azure AD & Terraform](https://github.com/kingsrule50/azure-ad-terraform-lab) | Azure • Identity • Terraform |
 
 ---
 
-## 3. Identity & Access Management (Entra ID)
+## 3. Identity & Access Management (Entra ID, AD & Okta)
 
 **Focus:** Identity lifecycle (Joiner • Mover • Leaver), identity administration, authentication, Conditional Access, privileged access, enterprise application integration, SSO, SCIM provisioning, access reviews, and Zero Trust.
 
@@ -117,7 +121,7 @@ SharePoint coverage is included in the Microsoft 365 Tenant Deployment project a
 | Project | Skills & Focus |
 | --- | --- |
 | [Microsoft Purview Data Protection](https://github.com/kingsrule50/m365-purview-data-protection) | Purview • DLP • Sensitivity Labels • Retention |
-| [Purview DLP Investigation & Tuning](https://github.com/kingsrule50/m365-purview-dlp-investigation-tuning-lab) | DLP Investigation • Policy Tuning |
+| Purview DLP Investigation & Tuning | Repository availability pending verification |
 | [Microsoft Purview Endpoint DLP — SFTP Protection](https://github.com/kingsrule50/m365-purview-endpoint-dlp-sftp) | Endpoint DLP • SFTP Security • Audit & Block • User Override |
 ---
 
@@ -137,7 +141,9 @@ SharePoint coverage is included in the Microsoft 365 Tenant Deployment project a
 
 ## 6. Copilot / AI in the Microsoft Ecosystem
 
-**Focus:** Microsoft 365 Copilot, Security Copilot, AI security and governance, and GitHub Copilot for Azure administration.
+**Focus:** Microsoft 365 Copilot, Copilot Studio, Security Copilot, AI security and governance, and GitHub Copilot for Azure administration.
+
+**Planned labs:** Copilot administration, permissions and data protection, and a Copilot Studio IT helpdesk agent. No completed public lab is claimed here.
 
 ---
 
@@ -167,18 +173,38 @@ SharePoint coverage is included in the Microsoft 365 Tenant Deployment project a
 | --- | --- |
 | [M365 SecOps Automation Toolkit](https://github.com/kingsrule50/m365-secops-automation-toolkit) | PowerShell • Microsoft Graph • Identity Auditing • Compliance Checks |
 
-**Tools & Technologies:** PowerShell, Azure CLI, Microsoft Graph, Bicep, and Power Automate.
+**Tools & Technologies:** PowerShell, Azure CLI, Microsoft Graph, Bicep, and Terraform. Workflow automation is covered in Section 8.
 
 ---
 
-## General Lab Collection
+## 8. Power Platform & Power Automate
 
-Projects covering additional platforms and operational skills outside the seven technical sections.
+**Focus:** Microsoft Forms, SharePoint, Power Automate approvals, Power Apps and workflow integration.
+
+**Planned labs:** IT access request and approval automation; Forms-to-SharePoint integration; onboarding workflow. Personal demonstrations will use synthetic data and remain separate from organizational work.
+
+---
+
+## 9. Enterprise Troubleshooting & Technical Support
+
+**Focus:** Ticket-based diagnosis, root cause analysis, remediation and validation across Microsoft 365, Azure, Entra ID, endpoints and infrastructure.
+
+**Planned labs:** Exchange mail flow, Teams connectivity, Entra sign-in and MFA, Intune enrollment, Azure VM connectivity and Jira Service Management.
+
+### Existing service desk projects
 
 | Project | Skills & Focus |
 | --- | --- |
 | [Kingsrule Helpdesk](https://github.com/kingsrule50/kingsrule-helpdesk-lab) | IT Support • Helpdesk Operations • Service Management |
 | [ServiceNow ITSM](https://github.com/kingsrule50/servicenow-itsm-lab) | IT Service Management • ServiceNow |
+
+---
+
+## 10. Technical Knowledge & Interview Preparation
+
+**Focus:** Scenario-based technical explanations, architecture decisions, troubleshooting and role-specific interview preparation.
+
+Public projects serve as evidence for interview discussions. Personal interview notes remain private; no public interview repository is claimed.
 
 ---
 
